@@ -1,0 +1,5 @@
+/backups/
+*.exe
+*.dmp
+__pycache__/
+*.py[cod]
